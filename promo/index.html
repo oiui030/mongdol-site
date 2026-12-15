@@ -277,7 +277,7 @@ footer span{margin-right:auto}
 
 /* v11: illustrated hero and closing */
 .hart{justify-self:center;width:100%;max-width:440px}
-.hart img{width:100%;display:block;--mh:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);--mv:linear-gradient(transparent,#000 12%,#000 94%,transparent);-webkit-mask-image:var(--mh),var(--mv);-webkit-mask-composite:source-in;mask-image:var(--mh),var(--mv);mask-composite:intersect}
+.hart img{width:100%;display:block;--mh:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);--mv:linear-gradient(transparent,#000 5%,#000 94%,transparent);-webkit-mask-image:var(--mh),var(--mv);-webkit-mask-composite:source-in;mask-image:var(--mh),var(--mv);mask-composite:intersect}
 .hero{background:#fcf2df}
 .try .toy{margin:40px auto 0}
 .last{position:relative;padding:0;text-align:left;background:#faeada;overflow:hidden}
@@ -291,12 +291,15 @@ footer span{margin-right:auto}
   .hero{padding-bottom:24px}
   .hero .row{gap:8px}
   .hart{max-width:360px;margin-top:-8px}
-  .hart img{aspect-ratio:4/4.2;object-fit:cover;object-position:42% 70%}
+  .hart img{aspect-ratio:auto}
   .try .toy{margin-top:28px}
   .last{padding:0}
   .lart img{height:300px;object-position:78% 60%}
   .ltx{position:static;padding:32px 20px 56px}
 }
+
+.lic{width:96px;height:96px;border-radius:22px;margin-bottom:20px;box-shadow:0 10px 24px -12px rgba(27,29,43,.45)}
+@media(max-width:860px){.lic{width:84px;height:84px;border-radius:19px;margin-bottom:16px}}
 </style>
 </head>
 <body>
@@ -435,8 +438,9 @@ footer span{margin-right:auto}
 <section class="last">
   <div class="lart"><img src="img/i-dusk.jpg" alt="해 질 녘 강변길을 걸으며 돌탑을 쌓는 사람" loading="lazy"></div>
   <div class="w ltx">
+    <img class="lic" src="img/icon.png" alt="몽돌 앱 아이콘">
     <h2>오늘의 돌,<br>하나 얹고 가세요</h2>
-    <p>집에 가는 길, 1분이면 충분해요.</p>
+    <p>집에 가는 길, 1분이면 충분해요.<br>App Store에서 이 아이콘을 찾아 주세요.</p>
     <a class="solid" id="planCta" href="https://apps.apple.com/kr/app/id6833487432">App Store에서 무료로 받기</a>
   </div>
 </section>
