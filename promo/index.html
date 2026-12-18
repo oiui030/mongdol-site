@@ -3,19 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>몽돌: 오늘의 탑 쌓기</title>
-<meta name="description" content="지하철에서, 약속 기다리며, 잠들기 전에. 손끝으로 돌을 하나씩 얹는 작은 돌탑 쌓기, 몽돌.">
-<meta property="og:title" content="몽돌: 신호 기다리는 1분, 돌탑 하나 쌓고 가요">
-<meta property="og:description" content="손끝으로 돌을 하나씩 얹는 작은 돌탑 쌓기. 광고 없음, 인터넷 없이도.">
-<meta property="og:type" content="website">
+<title>몽돌 홍보 페이지</title>
+<meta name="description" content="모두 같은 돌 7개로 하루 한 판, 무게중심을 맞춰 쌓는 돌탑 게임 몽돌.">
 <meta property="og:url" content="https://oiui030.github.io/mongdol-site/promo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="몽돌: 생각이 많은 날엔, 돌 하나만 올려 보세요">
+<meta property="og:description" content="모두 같은 돌 7개로 하루 한 판, 무게중심을 맞춰 쌓는 돌탑 게임. 광고 없이, 인터넷 없이도.">
 <meta property="og:image" content="https://oiui030.github.io/mongdol-site/promo/img/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icon.png">
-<link rel="apple-touch-icon" href="img/icon.png">
-<meta name="claude:search" content="몽돌: 오늘의 탑 쌓기를 소개하는 홍보 페이지. 게임 플레이 화면과 같은 종이 무대에서 좌우 버튼으로 돌을 옮겨 정중앙에 쌓아 보고, 오늘의 몽돌, 소원, 산과 바다 테마, 도감, 무료와 몽돌 프로 비교를 실제 게임 화면으로 본다. 흰 바탕에 크림색 종이 무대, 검은 알약 버튼을 쓰는 앱 그대로의 랜딩 페이지.">
+<meta name="claude:search" content="몽돌 홍보 페이지. 만든 이야기(숏폼 대신 1분, 산길 돌탑), 직접 해 보는 맛보기 판, 주말 산과 바다 테마, 무료와 몽돌 프로, 자주 묻는 것.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -278,15 +273,15 @@ footer span{margin-right:auto}
 /* v11: illustrated hero and closing */
 .hart{justify-self:center;width:100%;max-width:440px}
 .hart img{width:100%;display:block;--mh:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);--mv:linear-gradient(transparent,#000 5%,#000 94%,transparent);-webkit-mask-image:var(--mh),var(--mv);-webkit-mask-composite:source-in;mask-image:var(--mh),var(--mv);mask-composite:intersect}
-.hero{background:#fcf2df}
+.hero{background:#fce9d0}
 .try .toy{margin:40px auto 0}
-.last{position:relative;padding:0;text-align:left;background:#faeada;overflow:hidden}
+.last{position:relative;padding:0;text-align:left;background:#fbeedb;overflow:hidden}
 .lart img{width:100%;height:clamp(420px,46vw,620px);object-fit:cover;object-position:60% 50%;display:block}
 .ltx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:1040px;margin:0 auto}
 .ltx h2{font-size:clamp(26px,3vw,36px)}
-.ltx p{margin-top:10px;color:#5d5670}
+.ltx p{margin-top:10px;color:#4b4766}
 .ltx .solid{margin-top:24px}
-.ltx .fine{margin-top:12px;color:#7a7088}
+.ltx .fine{margin-top:12px;color:#6a6478}
 @media(max-width:860px){
   .hero{padding-bottom:24px}
   .hero .row{gap:8px}
@@ -300,6 +295,178 @@ footer span{margin-right:auto}
 
 .lic{width:96px;height:96px;border-radius:22px;margin-bottom:20px;box-shadow:0 10px 24px -12px rgba(27,29,43,.45)}
 @media(max-width:860px){.lic{width:84px;height:84px;border-radius:19px;margin-bottom:16px}}
+
+/* v14: story beats */
+.beats{list-style:none;margin:48px auto 0;padding:0;max-width:920px;display:grid;gap:72px}
+.beat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+.beat:nth-child(even) img{order:2}
+.beat img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;display:block}
+.beat img.tall{object-position:50% 62%}
+.beat .no{display:block;font:800 14px Urbanist,var(--f);color:var(--gold);letter-spacing:.04em}
+.beat p{margin-top:10px;font-size:17px;line-height:1.75;color:#4b4766}
+.beat p.em{margin-top:12px;font-size:19px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink)}
+.moral{margin:72px auto 0;max-width:560px;text-align:center;padding-top:40px;border-top:1px solid var(--line)}
+.moral p{font-size:18px;line-height:1.7;color:#4b4766}
+.moral b{display:block;margin-top:4px;font-size:22px;color:var(--ink);letter-spacing:-.02em}
+.moral small{display:block;margin-top:16px;font-size:14px;font-weight:700;color:var(--mut)}
+@media(max-width:860px){
+  .beats{margin-top:32px;gap:48px}
+  .beat{grid-template-columns:minmax(0,1fr);gap:18px}
+  .beat:nth-child(even) img{order:0}
+  .beat img{border-radius:20px}
+  .beat p{font-size:16px}
+  .beat p.em{font-size:17.5px}
+  .moral{margin-top:48px;padding-top:32px;text-align:left}
+  .moral b{font-size:20px}
+}
+/* v15: one weight scale (heading 700, body 500, emphasis 700 at body size) and one spacing scale (8 / 24 / 40) */
+h2{font-weight:700}
+.lead{font-weight:500;color:#5f6376}
+.eyebrow{margin-bottom:8px}
+.tx h2+p,.tx h1+p,.cen h2+p{margin-top:24px}
+.tx .lead+.lead{margin-top:8px}
+.tx .lead+.btns{margin-top:24px}
+.hero .fine{margin-top:8px}
+.beats{margin-top:40px;gap:80px}
+.beat{gap:40px}
+.beat .no{margin-bottom:8px}
+.beat p{margin-top:0;font-size:17px;font-weight:500;line-height:1.7;color:#4b4766}
+.beat p.em{margin-top:8px;font-size:17px;font-weight:700;line-height:1.7;letter-spacing:0;color:var(--ink)}
+.moral{margin-top:80px;padding-top:40px}
+.moral p{font-size:17px;font-weight:500}
+.moral b{margin-top:8px;font-size:19px;font-weight:700}
+.moral small{margin-top:24px;font-weight:600}
+.mrow{margin-top:40px}
+.mc .t{margin-top:24px}
+.mc h3{margin-top:8px;font-weight:700}
+.mc p{margin-top:8px;font-weight:500}
+.g3,.cards{margin-top:40px}
+.g3 h3{margin-top:24px}
+.g3 p{margin-top:8px}
+.try .toy{margin-top:40px}
+.faq h2{margin-bottom:24px}
+.plan .fine{margin-top:24px}
+.pc ul{margin-top:24px;gap:8px}
+.pc .price{margin-top:8px}
+.lic{margin-bottom:24px}
+.ltx p,.last p{margin-top:24px}
+.ltx .solid,.last .solid{margin-top:40px}
+.ltx .fine{margin-top:8px}
+@media(max-width:860px){
+  .tx h2+p,.tx h1+p,.cen h2+p{margin-top:24px}
+  .tx .lead+.btns{margin-top:24px}
+  .row,.row.flip{gap:40px}
+  .hero .row{gap:8px}
+  .beats{margin-top:40px;gap:40px}
+  .beat{gap:24px}
+  .beat p,.beat p.em{font-size:16px}
+  .moral{margin-top:40px;padding-top:40px}
+  .moral b{font-size:18px}
+  .mrow,.g3,.cards,.try .toy{margin-top:40px}
+  .g3.th h3{margin-top:8px}
+  .lic{margin-bottom:24px}
+}
+/* v16: per scene the key line leads (heading), the detail follows smaller; pictures smaller */
+.beat{grid-template-columns:minmax(0,380px) minmax(0,400px);justify-content:center;gap:56px}
+.beat:nth-child(even){grid-template-columns:minmax(0,400px) minmax(0,380px)}
+.beat .em{margin:0;font-size:22px;font-weight:700;line-height:1.45;letter-spacing:-.02em;color:var(--ink)}
+.beat p{margin-top:8px;font-size:16px;font-weight:400;line-height:1.7;color:var(--mut)}
+.beat img{aspect-ratio:4/3}
+.moral p{font-size:16px;font-weight:400;color:var(--mut)}
+.moral b{font-size:24px;font-weight:700;line-height:1.4}
+@media(max-width:860px){
+  .beat{grid-template-columns:minmax(0,1fr);gap:24px}
+  .beat img{aspect-ratio:16/10;max-width:none}
+  .beat .em{font-size:20px}
+  .beat p{font-size:15px}
+  .moral b{font-size:21px}
+}
+/* v17: every scene is one unit in one frame: same picture size, picture always first, a line between scenes */
+.beats{max-width:880px;margin:40px auto 0;gap:0}
+.beat,.beat:nth-child(even){padding:40px 0;border-top:1px solid var(--line)}
+.beat:first-child{border-top:0;padding-top:0}
+.beat img,.beat:nth-child(even) img{order:0;width:100%;aspect-ratio:4/3}
+@media(min-width:861px){
+  .beat,.beat:nth-child(even){grid-template-columns:400px minmax(0,1fr);gap:56px;align-items:center}
+}
+.moral{margin-top:0;padding-top:40px}
+@media(max-width:860px){
+  .beats{max-width:560px}
+  .beat,.beat:nth-child(even){grid-template-columns:minmax(0,1fr);gap:24px}
+  .beat img,.beat:nth-child(even) img{aspect-ratio:16/10}
+  .moral{max-width:560px;margin-inline:auto}
+}
+/* v18: one section rhythm (80 / 40), hero picture bottom right and a little smaller, toy beside its text */
+.sec{padding-block:80px}
+.hero{padding-block:40px 0}
+.hero .row{grid-template-columns:minmax(0,520px) minmax(0,400px);justify-content:space-between;align-items:center;max-width:1040px;margin-inline:auto}
+.hart{justify-self:end;align-self:end;max-width:380px}
+.last{padding-block:0}
+.try .w{display:grid;grid-template-columns:minmax(0,400px) 340px;justify-content:center;align-items:center;gap:80px}
+.try .tyx{text-align:left;margin:0;max-width:none}
+.try .tyx .lead{margin-inline:0}
+.try .toy{margin:0}
+.tip{margin-top:24px;padding-left:16px;border-left:3px solid var(--gold);font-size:16px;font-weight:700;line-height:1.6;color:var(--ink)}
+@media(max-width:860px){
+  .sec{padding-block:40px}
+  .hero{padding-block:24px 0}
+  .hero .row{grid-template-columns:minmax(0,1fr)}
+  .hart{justify-self:end;max-width:300px;margin-top:0}
+  .try .w{grid-template-columns:minmax(0,1fr);gap:40px}
+  .try .toy{margin:0 auto;max-width:340px}
+  .tip{font-size:15px}
+}
+.beat .by{display:block;margin-top:24px;font-size:14px;font-weight:600;color:var(--mut)}
+.beat:last-child{padding-bottom:0}
+/* v20: phone review: no orphan words, headings close to their text, no lone hero picture */
+h1,h2,h3,.lead,.tip,.fine,.mc p,summary{text-wrap:balance}
+.beat p{text-wrap:balance}
+details p,.last p{text-wrap:pretty}
+.tx h2+p,.tx h1+p,.cen h2+p{margin-top:8px}
+.beat .em{line-height:1.35}
+.moments h2{margin-bottom:0}
+@media(max-width:860px){
+  .tx h2+p,.tx h1+p,.cen h2+p{margin-top:8px}
+  .hero{padding-block:40px}
+  .hero .hart{display:none}
+  .try h2 br{display:none}
+  .tip br{display:none}
+}
+/* v21: page colours follow the riso pictures (navy ink, coral, mustard, teal on warm paper); no text over pictures */
+:root{--ink:#262a55;--mut:#666276;--faint:#b3aea6;--line:#ecdfcc;--key:#f8efe0;--paper:#fbeedb;--bg:#fffaf3;--gold:#e5a32e;--red:#d9503e;--teal:#2f8c8c}
+body{background:var(--bg)}
+.top{background:rgba(255,250,243,.92)}
+.beat .no{color:#b23f2f}
+.tip{border-left-color:var(--gold)}
+.pc.pro{background:#fff}
+.eyebrow,.mc .t{color:#b23f2f}
+.last{background:var(--paper)}
+.ltx{position:static;max-width:1040px;margin:0 auto;padding:56px max(4vw,20px) 80px;align-items:center;text-align:center}
+.ltx .lic{margin-inline:auto}
+.ltx p{color:var(--mut)}
+.lart img{height:clamp(320px,34vw,480px);object-position:50% 22%}
+@media(max-width:860px){
+  .lart img{height:260px;object-position:70% 55%}
+  .ltx{padding:40px 20px 56px;align-items:flex-start;text-align:left}
+  .ltx .lic{margin-inline:0}
+}
+.hero .fine{color:var(--mut)}
+footer{background:var(--bg)}
+/* v22: the closing picture melts into the paper below instead of ending on a hard edge */
+.lart{position:relative}
+.lart img{-webkit-mask-image:linear-gradient(#000 62%,transparent 100%);mask-image:linear-gradient(#000 62%,transparent 100%)}
+.ltx{padding-top:8px}
+@media(max-width:860px){.lart img{height:300px}.ltx{padding-top:0}}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:860px){.ltx{align-items:center;text-align:center}.ltx .lic{margin-inline:auto}.ltx p{text-wrap:balance}}
+/* v23: colours follow the game itself (cream paper, game ink, the red of the icon bowl), not the riso drafts */
+:root{--ink:#1b1d2b;--mut:#62657a;--line:#ece4d4;--key:#f7efe0;--paper:#fdf5e7;--bg:#fffbf4;--gold:#e0a82e;--red:#c8452f}
+.hero{background:#fdf5e7}
+.last{background:#fdf5e7}
+.beat .no,.eyebrow,.mc .t{color:#b63d2a}
+.top{background:rgba(255,251,244,.92)}
+.lart img{object-position:50% 78%}
+@media(max-width:860px){.lart img{object-position:72% 70%}}
 </style>
 </head>
 <body>
@@ -315,43 +482,61 @@ footer span{margin-right:auto}
 <section class="hero" id="top">
   <div class="w row">
     <div class="tx">
-      <h1>신호 기다리는 1분,<br>돌탑 하나 쌓고 가요</h1>
-      <p class="lead">지하철에서, 약속 기다리며, 잠들기 전에. 손끝으로 돌을 하나씩 얹는 작은 돌탑 쌓기.</p>
+      <h1>생각이 많은 날엔,<br>돌 하나만 올려 보세요</h1>
+      <p class="lead">모두 같은 돌 7개로 하루 한 판, 무게중심을 맞춰 쌓는 돌탑 게임</p>
       <div class="btns"><a class="solid" id="heroCta" href="https://apps.apple.com/app/apple-store/id6833487432?pt=129746786&amp;ct=promo_web&amp;mt=8">App Store에서 무료로 받기</a><a class="key" href="#toyS">여기서 해 보기</a></div>
-      <p class="fine">광고 없음, 인터넷 없이도</p>
+      <p class="fine">iPhone 게임, 광고 없이 인터넷 없이도 돼요</p>
     </div>
     <div class="hart"><img src="img/i-hero.jpg" alt="휴대폰에서 색색의 돌탑이 높이 쌓여 올라가는 그림" fetchpriority="high"></div>
   </div>
 </section>
 
-<section class="sec moments">
-  <div class="w"><div class="cen">
-    <h2>잠깐 비는 시간이면 충분해요</h2>
-    <p class="lead">주머니 속 돌탑, 꺼내면 바로 시작이에요.</p>
-  </div></div>
-  <div class="mrow">
-    <article class="mc"><img src="img/m-subway.jpg" alt="지하철에서 휴대폰으로 돌탑을 쌓는 사람" loading="lazy"><span class="t">출근길</span><h3>지하철 두 정거장</h3><p>터널에서 신호가 끊겨도 그대로 쌓여요.</p></article>
-    <article class="mc"><img src="img/m-wait.jpg" alt="카페 앞에서 친구를 기다리며 돌탑을 쌓는 사람" loading="lazy"><span class="t">약속 장소</span><h3>친구 기다리는 5분</h3><p>"어디야?" 보내 놓고, 돌 하나 더.</p></article>
-    <article class="mc"><img src="img/m-cross.jpg" alt="횡단보도 신호를 기다리며 돌탑을 쌓는 사람" loading="lazy"><span class="t">횡단보도</span><h3>신호 바뀌기 전 1분</h3><p>오늘의 돌 7개는 1분이면 끝나요.</p></article>
-    <article class="mc"><img src="img/m-bed.jpg" alt="잠들기 전 침대에서 돌탑을 쌓는 사람" loading="lazy"><span class="t">침대 위</span><h3>잠들기 전 한 판</h3><p>광고 없는 조용한 화면에서 하루를 마무리해요.</p></article>
+<section class="sec story" id="story">
+  <div class="w">
+    <div class="cen">
+      <span class="eyebrow">몽돌을 만든 이야기</span>
+      <h2>쉬려고 켠 휴대폰이<br>더 피곤했던 날</h2>
+    </div>
+    <ol class="beats">
+      <li class="beat">
+        <img src="img/i-before.jpg" alt="퇴근길 지하철에서 지친 얼굴로 휴대폰을 넘기는 사람" loading="lazy">
+        <div><span class="no">01</span><h3 class="em">숏폼을 볼수록<br>머리가 더 복잡했어요</h3><p>퇴근길 지하철에서 숏폼을 넘기다 보면, 내릴 때쯤 오히려 더 지쳐 있었어요. 쉬려고 켰는데 말이에요.</p></div>
+      </li>
+      <li class="beat">
+        <img src="img/i-wish.jpg" alt="산길 돌탑에 돌을 얹고 소원을 비는 사람" loading="lazy">
+        <div><span class="no">02</span><h3 class="em">산길 돌탑 앞의<br>1분이 떠올랐어요</h3><p>돌을 얹고 소원 빌던 때, 아무 생각 없이 손끝에만 집중하던 그 1분. 그 1분을 휴대폰 속에 넣어 보고 싶었어요.</p></div>
+      </li>
+      <li class="beat">
+        <img src="img/i-making.jpg" alt="밤에 책상에서 돌을 쌓아 보며 게임을 만드는 사람" loading="lazy">
+        <div><span class="no">03</span><h3 class="em">밤마다 돌 하나씩,<br>무게를 맞췄어요</h3><p>돌마다 무게가 실린 자리를 맞췄어요. 가운데면 반듯하게, 어긋나면 흔들흔들. 소원을 얹는 돌탑이라, 탑이 높아지면 소원도 이뤄지게 했어요.</p></div>
+      </li>
+      <li class="beat">
+        <img src="img/i-calm.jpg" alt="한산한 지하철에서 편안한 얼굴로 돌탑을 쌓는 사람" loading="lazy">
+        <div><span class="no">04</span><h3 class="em">만든 제가<br>제일 열심히 해요</h3><p>같은 퇴근길인데, 이제는 내릴 때 머리가 조금 가벼워요. 오늘의 돌 7개면 딱 한 정거장이에요.</p><small class="by">몽돌을 만든 소복</small></div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<section class="sec" id="try">
-  <div class="w row flip">
-    <div class="tx">
-      <h2>한 점에 집중하면<br>머릿속이 조용해져요</h2>
-      <p class="lead">돌마다 무게가 실린 점이 있어요. 아래 돌 가운데에 맞추면 딱, 삐끗하면 흔들흔들. 이 짧은 집중이 은근히 개운해요.</p>
-    </div>
-    <div class="media vid"><video id="vid" src="play.mp4" poster="img/poster.jpg" muted loop playsinline preload="metadata" aria-label="몽돌, 산, 바다 테마에서 탑을 쌓는 실제 플레이"></video></div>
+<section class="sec moments">
+  <div class="w"><div class="cen">
+    <h2>빨리 누르는 쌓기와는 달라요</h2>
+    <p class="lead">몽돌은 타이밍이 아니라 무게로 쌓아요.</p>
+  </div></div>
+  <div class="mrow">
+    <article class="mc"><img src="img/g-balance.jpg" alt="게임 화면: 콤보 7번으로 쌓은 돌탑" loading="lazy"><span class="t">하나</span><h3>타이밍 말고, 무게중심</h3><p>돌마다 모양과 무게가 달라요. 아래 돌 정중앙에 무게중심이 오게 놓아야 탑이 서요.</p></article>
+    <article class="mc"><img src="img/g-daily.jpg" alt="게임 화면: 오늘의 몽돌, 전 세계가 같은 돌 7개" loading="lazy"><span class="t">둘</span><h3>하루 한 판, 모두 같은 돌 7개</h3><p>오늘의 몽돌은 전 세계가 같은 돌을 받아요. 날마다 바람, 미끄러움 같은 규칙이 하나씩 붙어요.</p></article>
+    <article class="mc"><img src="img/g-share.jpg" alt="게임 화면: 같은 돌 7개, 나는 4개. 너는?" loading="lazy"><span class="t">셋</span><h3>몇 개 쌓았는지만 나눠요</h3><p>결과는 탑 한 장과 "같은 돌 7개, 나는 4개. 너는?" 한 줄이에요.</p></article>
+    <article class="mc"><img src="img/g-wish.jpg" alt="게임 화면: 다음 판에 소원을 얹어 볼까요?" loading="lazy"><span class="t">넷</span><h3>탑에 소원을 얹어요</h3><p>산길 돌탑처럼 소원을 하나 빌고 쌓아요. 탑이 LV 20에 닿으면 소원이 이뤄져요.</p></article>
   </div>
 </section>
 
 <section class="sec try" id="toyS">
   <div class="w">
-    <div class="cen">
-      <h2>지금, 하나 얹어 볼까요?</h2>
-      <p class="lead">버튼이나 끌기로 옮기고, 놓으면 떨어져요. 일곱 개까지 쌓아 보세요.</p>
+    <div class="cen tyx">
+      <h2>가운데에 딱, <br>그 맛에 하나 더</h2>
+      <p class="lead">직접 하나 얹어 보세요.<br>버튼이나 끌기로 옮기고, 놓으면 떨어져요.</p>
+      <p class="tip">한가운데에 맞으면 딱, 연달아 맞으면 콤보. <br>한&nbsp;점에만 집중하다 보면 다른 생각이 잠깐 멈춰요.</p>
     </div>
     <div class="stage toy" id="toy" tabindex="0" aria-label="몽돌 맛보기. 왼쪽, 오른쪽 버튼이나 화살표 키로 돌을 옮기고, 아래 버튼이나 스페이스로 떨어뜨려요">
       <canvas id="cv"></canvas>
@@ -376,36 +561,16 @@ footer span{margin-right:auto}
   </div>
 </section>
 
-<section class="sec" id="wish">
-  <div class="w row">
-    <div class="tx">
-      <h2>돌 하나에<br>소원 하나</h2>
-      <p class="lead">산길 돌탑에 돌을 얹으며 빌던 그 마음 그대로. 탑에 소원을 얹고 LV 20까지 쌓으면, 게임 속 소원이 이뤄져요.</p>
-    </div>
-    <div class="media ill"><img src="img/i-wish.jpg" alt="산길 돌탑에 돌을 얹고 소원을 비는 사람" loading="lazy"><q>올해 안에 마라톤 완주</q></div>
-  </div>
-</section>
-
-<section class="sec" id="daily">
-  <div class="w row flip">
-    <div class="tx">
-      <h2>오늘의 돌 7개,<br>친구는 몇 개?</h2>
-      <p class="lead">매일 모두에게 같은 돌 일곱 개가 와요. 기회는 한 번, 결과는 한 줄로 보내요.</p>
-    </div>
-    <div class="media ill"><img src="img/i-friends.jpg" alt="벤치에 앉아 오늘의 몽돌 결과를 비교하는 두 친구" loading="lazy"><div class="res mini" aria-label="오늘의 몽돌 결과 예시"><small>오늘의 몽돌 #31</small><div class="n"><b>6</b><em>/7</em></div></div></div>
-  </div>
-</section>
-
 <section class="sec">
   <div class="w">
     <div class="cen">
-      <h2>주말엔 산으로, 바다로</h2>
-      <p class="lead">토요일엔 산, 일요일엔 바다에서 쌓아요. 몽돌 프로가 있으면 언제든 골라서요.</p>
+      <h2>요일마다, 계절마다 다른 돌</h2>
+      <p class="lead">오늘의 몽돌은 토요일엔 산, 일요일엔 바다에서 쌓아요. <br>12월부터 2월까지는 겨울 몽돌 5종이 찾아와요.</p>
     </div>
     <div class="g3 th">
-      <figure style="margin:0"><div class="pic"><img src="img/t-pebble.jpg" alt="몽돌 테마의 탑" loading="lazy"></div><h3>몽돌 <span>무료</span></h3></figure>
-      <figure style="margin:0"><div class="pic"><img src="img/t-rock.jpg" alt="산 테마의 탑" loading="lazy"></div><h3>산 <span>토요일 무료 · Pro 상시</span></h3></figure>
-      <figure style="margin:0"><div class="pic"><img src="img/t-water.jpg" alt="바다 테마: 하마 위에 하마를 쌓은 탑" loading="lazy"></div><h3>바다 <span>일요일 무료 · Pro 상시</span></h3></figure>
+      <figure style="margin:0"><div class="pic"><img src="img/t-pebble.jpg" alt="몽돌 테마의 탑" loading="lazy"></div><h3>몽돌 <span>평일</span></h3></figure>
+      <figure style="margin:0"><div class="pic"><img src="img/t-rock.jpg" alt="산 테마의 탑" loading="lazy"></div><h3>산 <span>토요일</span></h3></figure>
+      <figure style="margin:0"><div class="pic"><img src="img/t-water.jpg" alt="하마를 쌓은 바다 테마의 탑" loading="lazy"></div><h3>바다 <span>일요일</span></h3></figure>
     </div>
   </div>
 </section>
@@ -418,20 +583,21 @@ footer span{margin-right:auto}
         <ul><li>몽돌 테마와 오늘의 몽돌</li><li>소원, 도감, 기록</li></ul>
         <div class="go"><a class="key" href="https://apps.apple.com/app/apple-store/id6833487432?pt=129746786&amp;ct=promo_web&amp;mt=8">무료로 받기</a></div></div>
       <div class="pc pro"><b>몽돌 프로</b><p class="price">₩4,900</p>
-        <ul><li>자유 플레이에서 산·바다 테마 언제든 선택</li><li>한 번 사면 계속, 구독 없음</li></ul>
+        <ul><li>산과 바다 테마, 자유 플레이에서 언제든</li><li>한 번 사면 계속, 구독 없음</li></ul>
         <div class="go"><a class="solid" href="https://apps.apple.com/app/apple-store/id6833487432?pt=129746786&amp;ct=promo_web&amp;mt=8">앱 받고 산과 바다 열기</a></div></div>
     </div>
-    <p class="fine">광고도 로그인도 없어요. 결제는 Apple이 처리해요.</p>
+    <p class="fine">결제는 Apple이 처리해요. 지금 무료인 것은 앞으로도 무료예요.</p>
   </div>
 </section>
 
 <section class="sec faq" id="faq">
   <div class="w"><div class="cen">
     <h2>자주 묻는 것</h2>
-    <details><summary>인터넷 없이도 되나요?</summary><p>네. 기본 게임 플레이는 인터넷 연결 없이 할 수 있어요. 다만 몽돌 프로 구매·구매 복원과 Game Center 기능에는 인터넷 연결이 필요해요. 로그인 없이도 기본 플레이를 즐길 수 있어요.</p></details>
+    <details><summary>인터넷 없이도 되나요?</summary><p>네. 게임은 모두 휴대폰 안에서 돌아가서, 비행기 모드에서도 오늘의 몽돌과 자유 플레이를 할 수 있어요. 몽돌 프로 구입과 복원, Game Center 순위, iCloud 백업만 인터넷이 연결됐을 때 돼요. 로그인은 필요 없어요.</p></details>
+    <details><summary>다른 쌓기 게임과 뭐가 달라요?</summary><p>화면을 빨리 누르는 타이밍 게임이 아니에요. 돌마다 모양과 무게가 달라서 무게중심을 맞춰야 서고, 오늘의 몽돌은 모두 같은 돌 7개로 하루 한 판만 해요. 광고도 없어요.</p></details>
     <details><summary>오늘의 몽돌을 놓치면요?</summary><p>하루 한 판이라 지난 날은 다시 할 수 없어요. 대신 자유 플레이는 언제든 무제한이에요.</p></details>
-    <details><summary>프로를 사면 오늘의 몽돌이 달라지나요?</summary><p>아니요. 오늘의 몽돌은 모두에게 같은 문제라 누구나 똑같이 무료예요.</p></details>
-    <details><summary>어느 기기에서 하나요?</summary><p>iPhone(iOS 17 이상)이에요. 한국어, 영어, 일본어, 중국어(간체, 번체)를 지원해요.</p></details>
+    <details><summary>프로를 사면 오늘의 몽돌이 달라지나요?</summary><p>아니요. 오늘의 몽돌은 모두에게 같은 돌이라, 누구나 똑같이 무료예요.</p></details>
+    <details><summary>어느 기기에서 하나요?</summary><p>iPhone에서 할 수 있어요(iOS 17 이상). 한국어, 영어, 일본어, 중국어(간체, 번체)를 지원해요.</p></details>
   </div></div>
 </section>
 
@@ -440,14 +606,14 @@ footer span{margin-right:auto}
   <div class="w ltx">
     <img class="lic" src="img/icon.png" alt="몽돌 앱 아이콘">
     <h2>오늘의 돌,<br>하나 얹고 가세요</h2>
-    <p>집에 가는 길, 1분이면 충분해요.<br>App Store에서 이 아이콘을 찾아 주세요.</p>
+    <p>집에 가는 길, 1분이면 충분해요.<br>App Store에서 '몽돌 게임'을 검색해도 돼요.</p>
     <a class="solid" id="planCta" href="https://apps.apple.com/app/apple-store/id6833487432?pt=129746786&amp;ct=promo_web&amp;mt=8">App Store에서 무료로 받기</a>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="w"><span>© 2026 소복(sobok)</span><a href="https://oiui030.github.io/mongdol-site/">지원</a><a href="https://oiui030.github.io/mongdol-site/privacy.html">개인정보 처리방침</a></div>
+  <div class="w"><span>© 2026 소복(sobok)</span><a href="https://oiui030.github.io/mongdol-site/support.html">지원</a><a href="https://oiui030.github.io/mongdol-site/privacy.html">개인정보 처리방침</a></div>
 </footer>
 
 <div class="bar" id="bar"><a class="solid" href="https://apps.apple.com/app/apple-store/id6833487432?pt=129746786&amp;ct=promo_web&amp;mt=8">App Store에서 무료로 받기</a></div>
@@ -461,13 +627,13 @@ try { const g = document.createElement('canvas'); g.width = g.height = 440; cons
 const PAL = [['#ffb38a','#ff6f6f'],['#9be7c4','#2fae8a'],['#ffe17a','#f2962e'],['#c4b2ff','#6f55e0'],['#8fd3f4','#3d7fe0'],['#ffa7c4','#e8508a'],['#ffd28a','#ef7d3c']];
 /* stone row in the dark cards, like the app's daily card */
 const row = PAL.map((c, i) => { const x = 8 + i * 15.5, g = 'g' + i; return `<defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><ellipse cx="${x}" cy="18" rx="7" ry="${4 + (i % 3)}" fill="url(#${g})"/>`; }).join('');
-document.querySelectorAll('.res svg').forEach((s, k) => s.innerHTML = row.replaceAll('id="g', 'id="k' + k + 'g').replaceAll('#g', '#k' + k + 'g'));
+document.querySelectorAll('.res svg, .none-svg').forEach((s, k) => s.innerHTML = row.replaceAll('id="g', 'id="k' + k + 'g').replaceAll('#g', '#k' + k + 'g'));
 
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* real play video: muted, plays only while on screen; with reduced motion it waits for the viewer */
-const vid = document.getElementById('vid');
+const vid = document.getElementById('vid'); if (vid) {
 if (RM) vid.controls = true;
-else new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vid.play().catch(() => { vid.controls = true; }); else vid.pause(); }), { threshold: .35 }).observe(vid);
+else new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vid.play().catch(() => { vid.controls = true; }); else vid.pause(); }), { threshold: .35 }).observe(vid); }
 
 /* mobile bottom bar: shows once the hero buttons scroll away, hides at the last card */
 const bar = document.getElementById('bar'), seen = new Set();
